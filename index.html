@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precision Auto Care — Austin, TX | Honest Auto Repair on Burnet Road</title>
+  <meta name="description" content="Precision Auto Care — a family-run auto repair shop on Burnet Road, Austin. ASE-certified techs, prices agreed before work starts, 24-month warranty. Open Monday to Saturday.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top strip: today's hours are filled in by script.js -->
+  <div class="topbar">
+    <p><span class="dot"></span> <span id="today-hours">Open today: 7:30 AM – 6:00 PM</span> &nbsp;·&nbsp; 4810 Burnet Road, Austin, TX &nbsp;·&nbsp; (512) 555-0139</p>
+  </div>
+
+  <!-- Header: logo left, links right, sticks to the top while scrolling -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="Precision Auto Care home">
+      <svg class="logo-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a4.2 4.2 0 0 1 5.6-4L17.5 5l1.3 2.7 3.1-.9a4.2 4.2 0 0 1-5.3 5L7.4 20.9a2.05 2.05 0 0 1-2.9 0l-2.6-2.6a2.05 2.05 0 0 1 0-2.9l9.1-9.1a4.2 4.2 0 0 1 .7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" transform="scale(0.92) translate(1 1)"/></svg>
+      <span>Precision <em>Auto Care</em></span>
+    </a>
+    <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#services">Services</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+      <a class="call-button" href="tel:+15125550139">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        Call the shop
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO: big photo of the shop floor, one clear promise, two clear buttons -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="hero-badge">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+        4.8 — from 900+ Austin drivers
+      </p>
+      <h1>Fixed right.<br><em>Priced before we start.</em></h1>
+      <p class="hero-sub">We're a family-run repair shop on Burnet Road. We check your car first, agree the full price with you, and only do the work you say yes to.</p>
+      <div class="hero-buttons">
+        <a class="button" href="tel:+15125550139">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          Call (512) 555-0139
+        </a>
+        <a class="button button-ghost" href="https://maps.google.com/?q=4810+Burnet+Road+Austin+TX" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="hero-chips">
+        <span>ASE-certified techs</span>
+        <span>24-month warranty</span>
+        <span>Same-day service</span>
+        <span>Free courtesy check</span>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#services" aria-label="Scroll to services">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 10l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- Moving strip: the makes we service, scrolling slowly -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ford</span><i></i><span>Chevrolet</span><i></i><span>Toyota</span><i></i><span>Honda</span><i></i><span>Jeep</span><i></i><span>Nissan</span><i></i><span>Subaru</span><i></i><span>BMW</span><i></i><span>Volkswagen</span><i></i><span>Hyundai</span><i></i>
+      <span>Ford</span><i></i><span>Chevrolet</span><i></i><span>Toyota</span><i></i><span>Honda</span><i></i><span>Jeep</span><i></i><span>Nissan</span><i></i><span>Subaru</span><i></i><span>BMW</span><i></i><span>Volkswagen</span><i></i><span>Hyundai</span><i></i>
+    </div>
+  </div>
+
+  <!-- TRUST ROW: the four promises that sit under everything we do -->
+  <section class="trust">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="9" r="5.5" stroke="currentColor" stroke-width="1.8"/><path d="M8.8 13.5 7.5 21l4.5-2.4L16.5 21l-1.3-7.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.8 9l1.6 1.6 3-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>ASE-certified techs</h3>
+        <p>Every tech on the floor is ASE certified and keeps training on newer cars each year.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 2.6v5.2c0 4.6-3 8-7 10.2-4-2.2-7-5.6-7-10.2V5.6L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 11.8l2.3 2.3 4.2-4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>24-month warranty</h3>
+        <p>Parts and labour are covered for 24 months or 24,000 miles, whichever comes first.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5.5" y="4.5" width="13" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 4.5a3 3 0 0 1 6 0" stroke="currentColor" stroke-width="1.8"/><path d="M8.8 13.2l2 2 4.4-4.6M8.8 18.2h6.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Free courtesy check</h3>
+        <p>Fluids, belts, tyres and battery checked free with every visit — we show you what we find.</p>
+      </div>
+      <div class="trust-item reveal">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.5h11a1.5 1.5 0 0 1 1.5 1.5v15.5l-2.5-1.6-2.5 1.6-2.5-1.6-2.5 1.6-2.5-1.6V5A1.5 1.5 0 0 1 7 3.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.5h5.6M9.2 12h5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <h3>Honest quotes first</h3>
+        <p>You approve the full price before any work starts. If we find more, we call before we touch it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES: photo cards for the four most-booked jobs -->
+  <section class="section" id="services">
+    <p class="eyebrow">Services &amp; prices</p>
+    <h2>The jobs we do <em>every day</em></h2>
+    <p class="section-intro">Straight prices, no jargon. If a job needs a closer look first, we say so — and the quote is always free.</p>
+
+    <div class="service-grid">
+      <article class="service-card reveal">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=900&auto=format&fit=crop" alt="Fresh oil being poured into an engine"><span class="tag">Most booked</span></div>
+        <div class="service-body">
+          <div class="service-line"><h3>Oil Change</h3><p class="price">from $49</p></div>
+          <p>Full-synthetic oil, a new filter, and a free check of fluids, belts and tyres. In and out in about 45 minutes.</p>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1613214149922-f1809c99b414?q=80&w=900&auto=format&fit=crop" alt="A wheel being removed for brake work"><span class="tag">Free inspection</span></div>
+        <div class="service-body">
+          <div class="service-line"><h3>Brake Service</h3><p class="price">from $189</p></div>
+          <p>Pads, rotors and fluid, fitted properly and road-tested before you leave. Squeaks and grinding checked free.</p>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=900&auto=format&fit=crop" alt="Close-up of a car engine during diagnostics"><span class="tag">Fee off with repair</span></div>
+        <div class="service-body">
+          <div class="service-line"><h3>Engine Diagnostics</h3><p class="price">$89</p></div>
+          <p>Check-engine light on? We find the real cause and show you the readings. If we do the repair, the $89 comes off your bill.</p>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-photo"><img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?q=80&w=900&auto=format&fit=crop" alt="New tyres stacked and ready to fit"><span class="tag">Same day</span></div>
+        <div class="service-body">
+          <div class="service-line"><h3>Tires &amp; Alignment</h3><p class="price">from $25</p></div>
+          <p>Rotation, balancing and laser alignment, so your tyres wear evenly and the car drives straight.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Full price list: two calm columns, like a real shop's service board -->
+    <div class="price-list reveal">
+      <div>
+        <h3>Everyday services</h3>
+        <ul>
+          <li><span>Full-synthetic oil change</span><b>$49.95</b></li>
+          <li><span>Tire rotation</span><b>$24.95</b></li>
+          <li><span>Battery test &amp; replacement</span><b>from $129</b></li>
+          <li><span>Texas state inspection</span><b>$25.00</b></li>
+          <li><span>Engine air filter</span><b>$29.95</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Repairs</h3>
+        <ul>
+          <li><span>Brake inspection</span><b>Free</b></li>
+          <li><span>Brake pads, per axle</span><b>from $189</b></li>
+          <li><span>Engine diagnostics</span><b>$89.00</b></li>
+          <li><span>Four-wheel alignment</span><b>$99.95</b></li>
+          <li><span>AC service &amp; recharge</span><b>from $119</b></li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-note">Every price is agreed with you in writing before work starts — and the old parts are yours to see when you collect the car.</p>
+  </section>
+
+  <!-- Special offer: free brake inspection -->
+  <section class="offer reveal">
+    <div class="offer-inner">
+      <p class="offer-tag">No appointment needed</p>
+      <h2>Free brake inspection — takes about 20 minutes</h2>
+      <p>Hear a squeak, a grind, or feel the pedal go soft? Roll in and we'll check pads, rotors and fluid, free. If nothing's wrong, we'll tell you that too.</p>
+      <a class="button button-light" href="tel:+15125550139">Call before you come</a>
+    </div>
+  </section>
+
+  <!-- STORY: photo on one side, honest story and proof numbers on the other -->
+  <section class="section story" id="story">
+    <div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?q=80&w=1400&auto=format&fit=crop" alt="One of our techs working through an engine repair"></div>
+    <div class="story-text reveal">
+      <p class="eyebrow">Our story</p>
+      <h2>A shop built on one <em>simple rule</em></h2>
+      <p>Ray Delgado opened Precision Auto Care in 2008 with two lifts, a borrowed compressor and one rule: never sell a repair a car doesn't need.</p>
+      <p>Seventeen years on we have six lifts and a waiting room with decent coffee, but the rule hasn't changed. We show you the worn part, explain the options in plain words, and let you decide.</p>
+      <div class="stats">
+        <div><b>2008</b><span>Open on Burnet Road</span></div>
+        <div><b>15k+</b><span>Cars back on the road</span></div>
+        <div><b>4.8</b><span>From 900+ reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery strip: the work, and where it ends up — back on the road -->
+  <section class="gallery" aria-label="Photos from the shop">
+    <img class="reveal" src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?q=80&w=1400&auto=format&fit=crop" alt="Hand tools laid out ready for the day's work">
+    <img class="reveal" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=900&auto=format&fit=crop" alt="A customer's car back on the road after its service">
+    <img class="reveal" src="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=900&auto=format&fit=crop" alt="Evening traffic on an Austin street at sunset">
+  </section>
+
+  <!-- REVIEWS: trust builders, shown as cards with stars -->
+  <section class="section" id="reviews">
+    <p class="eyebrow">Reviews</p>
+    <h2>What Austin drivers <em>actually say</em></h2>
+    <div class="review-grid">
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+        </p>
+        <p>"They showed me the old brake pads and walked me through what was wrong before charging me a cent. First shop I've actually trusted."</p>
+        <cite>— Dana W., Honda CR-V</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+        </p>
+        <p>"Quoted me forty dollars less than the dealer for the same job, explained every line of it, and the car was ready by lunch."</p>
+        <cite>— Marcus T., Austin</cite>
+      </article>
+      <article class="review-card reveal">
+        <p class="stars" aria-label="5 out of 5 stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+        </p>
+        <p>"My check-engine light turned out to be a loose gas cap. They tightened it, cleared the code and charged me nothing. That's why I keep coming back."</p>
+        <cite>— Elena R., regular since 2019</cite>
+      </article>
+    </div>
+  </section>
+
+  <!-- VISIT: hours (today is highlighted by script.js), address, directions -->
+  <section class="section visit" id="visit">
+    <div class="visit-card reveal">
+      <p class="eyebrow">Opening hours</p>
+      <h2>When we're in</h2>
+      <table class="hours-table" id="hours-table">
+        <tr data-days="1,2,3,4,5"><td>Monday – Friday</td><td>7:30 AM – 6:00 PM</td></tr>
+        <tr data-days="6"><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-days="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="today-note" id="today-note"></p>
+    </div>
+    <div class="visit-card reveal">
+      <p class="eyebrow">Find us</p>
+      <h2>4810 Burnet Road</h2>
+      <p class="address">Austin, TX 78756<br>Free parking out front · Early drop-off box by the door for keys</p>
+      <ul class="features">
+        <li>Loaner cars and a free shuttle within 5 miles</li>
+        <li>Waiting room with Wi-Fi and coffee</li>
+        <li>After-hours key drop — leave the car, we'll call by 9 AM</li>
+        <li>Fleet and small-business accounts welcome</li>
+      </ul>
+      <a class="button" href="https://maps.google.com/?q=4810+Burnet+Road+Austin+TX" target="_blank" rel="noopener">Get directions on Google Maps</a>
+    </div>
+  </section>
+
+  <!-- CONTACT: simple form, script.js shows the thank-you note -->
+  <section class="section contact" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Ask us anything</h2>
+    <p class="section-intro">Not sure what's wrong with the car? Describe the noise — we've heard most of them. We reply within one working day.</p>
+    <form id="contact-form" class="reveal">
+      <div class="form-row">
+        <div>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Hi! My car has started making a noise when..." required></textarea>
+      <button class="button" type="submit">Send message</button>
+      <p class="form-note" id="form-note" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-logo">Precision <em>Auto Care</em></p>
+    <p>4810 Burnet Road, Austin, TX 78756 · (512) 555-0139 · Open Monday to Saturday</p>
+    <p class="footer-social">
+      <a href="#" aria-label="Precision Auto Care on Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg>
+        Instagram
+      </a>
+      <a href="#" aria-label="Precision Auto Care on Facebook">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15.5 3.5h2.8v3.6h-2.8a1.4 1.4 0 0 0-1.4 1.4v2.3h4.2l-.6 3.6h-3.6v7.1h-3.8v-7.1H7.6V10.8h2.7V8.2a4.7 4.7 0 0 1 4.7-4.7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        Facebook
+      </a>
+    </p>
+    <p>Follow along — we post the interesting jobs and the odd classic that rolls in.</p>
+    <p class="footer-small">© <span id="year">2026</span> Precision Auto Care · Demo website — a fictional shop, made as a design sample.</p>
+  </footer>
+
+  <!-- Sticky call button on phones: one tap and the customer is calling -->
+  <a class="sticky-call" href="tel:+15125550139">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    Call the shop
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
